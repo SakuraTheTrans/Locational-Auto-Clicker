@@ -26,4 +26,5 @@ while(True):
     priorPosition = pyautogui.position()
     pyautogui.click(savedClickPosition.x,savedClickPosition.y)
     print("Click!")
-    pyautogui.moveTo(priorPosition.x,priorPosition.y)
+    if (interval > 5000) :
+        pyautogui.moveTo(priorPosition.x,priorPosition.y)
